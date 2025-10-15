@@ -1,0 +1,4 @@
+com/codeup/libronova/model/BookTest.class
+com/codeup/libronova/model/LoanTest.class
+com/codeup/libronova/service/LoanServiceTest.class
+com/codeup/libronova/service/BookServiceTest.class

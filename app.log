@@ -1,0 +1,559 @@
+Oct 13, 2025 11:48:19 PM com.codeup.libronova.config.DatabaseConnection getConnection
+GRAVE: Failed to establish database connection: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Oct 13, 2025 11:48:19 PM com.codeup.libronova.config.DatabaseConnection testConnection
+GRAVE: Database connection test failed: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Oct 13, 2025 11:50:20 PM com.codeup.libronova.config.DatabaseConnection getConnection
+GRAVE: Failed to establish database connection: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Oct 13, 2025 11:50:20 PM com.codeup.libronova.config.DatabaseConnection testConnection
+GRAVE: Database connection test failed: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+oct 14, 2025 4:53:56 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:15:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:16:06 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:16:13 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:16:25 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:18:11 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:18:19 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:18:23 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:21:47 P. M. com.codeup.libronova.config.DatabaseConnection closeConnection
+INFORMACIÓN: Database connection closed successfully
+oct 14, 2025 5:22:41 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:22:50 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:22:59 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:13 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection logOperation
+INFORMACIÓN: Operation: Insert Loan - SUCCESS
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection logOperation
+INFORMACIÓN: Operation: Update Book Stock - SUCCESS
+oct 14, 2025 5:23:34 P. M. com.codeup.libronova.config.DatabaseConnection closeConnection
+INFORMACIÓN: Database connection closed successfully
+oct 14, 2025 5:23:50 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 17:28:08] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 17:28:08] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 17:28:08] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 17:28:08] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 17:28:09] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 17:28:09] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 17:28:14] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 17:28:14] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 17:28:45] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE returned = FALSE AND due_date < CURDATE() ORDER BY due_date 
+[2025-10-14 17:28:48] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:29:12] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan ORDER BY loan_date DESC 
+[2025-10-14 17:29:17] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 17:29:18] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 17:33:36] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 17:33:36] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 17:33:36] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 17:33:36] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 17:33:36] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 17:33:36] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 17:33:43] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 17:33:43] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 17:33:47] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:34:02] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 17:34:04] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 17:35:50] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 17:35:50] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 17:35:50] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 17:35:50] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 17:35:51] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 17:35:51] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 17:35:58] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 17:35:58] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 17:36:02] [INFO] com.codeup.libronova.ui.LibraryUI - Starting export of books catalog to CSV 
+[2025-10-14 17:36:02] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:36:06] [INFO] com.codeup.libronova.ui.LibraryUI - Export cancelled by user 
+[2025-10-14 17:36:08] [INFO] com.codeup.libronova.ui.LibraryUI - Starting export of overdue loans to CSV 
+[2025-10-14 17:36:08] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE returned = FALSE AND due_date < CURDATE() ORDER BY due_date 
+[2025-10-14 17:36:11] [INFO] com.codeup.libronova.ui.LibraryUI - Export cancelled by user 
+[2025-10-14 17:36:14] [INFO] com.codeup.libronova.ui.LibraryUI - Starting export of books catalog to CSV 
+[2025-10-14 17:36:14] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:36:23] [INFO] com.codeup.libronova.service.impl.ExportServiceImpl - Successfully exported 5 books to /home/Coder/Descargas/libros_export.csv 
+[2025-10-14 17:36:24] [INFO] com.codeup.libronova.ui.LibraryUI - Books catalog exported successfully: 5 books to /home/Coder/Descargas/libros_export.csv 
+[2025-10-14 17:37:26] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE id = ? 
+[2025-10-14 17:37:26] [WARNING] com.codeup.libronova.service.impl.LoanServiceImpl - Loan not found or already returned 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE id = ? 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update: UPDATE loan SET returned = TRUE, return_date = ?, fine_amount = ? WHERE id = ? 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Update affected 1 rows 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE id = ? 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update: UPDATE book SET stock = ? WHERE id = ? 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.dao.BaseDAO - Update affected 1 rows 
+[2025-10-14 17:37:31] [INFO] com.codeup.libronova.service.impl.LoanServiceImpl - Book returned successfully. Fine amount: 607.00 
+[2025-10-14 17:37:45] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:37:58] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE stock > 0 ORDER BY title 
+[2025-10-14 17:38:08] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE returned = FALSE AND due_date < CURDATE() ORDER BY due_date 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE id = ? 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update: UPDATE loan SET returned = TRUE, return_date = ?, fine_amount = ? WHERE id = ? 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Update affected 1 rows 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE id = ? 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update: UPDATE book SET stock = ? WHERE id = ? 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.dao.BaseDAO - Update affected 1 rows 
+[2025-10-14 17:38:20] [INFO] com.codeup.libronova.service.impl.LoanServiceImpl - Book returned successfully. Fine amount: 602.00 
+[2025-10-14 17:38:25] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan WHERE returned = FALSE AND due_date < CURDATE() ORDER BY due_date 
+[2025-10-14 17:38:35] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 17:38:43] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 17:38:44] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:18:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:23:48 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:26:35 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:27:21 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:00 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:00 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:00 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:01 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:01 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:01 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:01 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:34:01 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 18:35:08] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:35:08] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:35:08] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:35:08] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:35:08] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:35:08] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:35:15] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 18:35:15] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 18:35:53] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 18:36:14] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE title LIKE ? AND author LIKE ? ORDER BY title 
+[2025-10-14 18:36:26] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE title LIKE ? ORDER BY title 
+[2025-10-14 18:36:37] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM member WHERE active = TRUE ORDER BY name 
+[2025-10-14 18:36:51] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 18:36:52] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 6:40:11 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:11 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:11 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:12 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:12 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:12 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:12 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:40:12 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 18:41:06] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:41:06] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:41:06] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:41:06] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:41:06] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:41:06] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:41:17] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 18:41:17] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 18:41:25] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 18:41:36] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE title LIKE ? ORDER BY title 
+[2025-10-14 18:41:48] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM member WHERE name LIKE ? ORDER BY name 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM loan WHERE member_id = ? AND returned = FALSE 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE id = ? 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM member WHERE id = ? 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM loan WHERE member_id = ? AND book_id = ? AND returned = FALSE 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO loan (book_id, member_id, loan_date, due_date, returned, fine_amount) VALUES (?, ?, ?, ?, ?, ?) 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 5 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update: UPDATE book SET stock = ? WHERE id = ? 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.dao.BaseDAO - Update affected 1 rows 
+[2025-10-14 18:42:04] [INFO] com.codeup.libronova.service.impl.LoanServiceImpl - Loan created successfully with ID: 5 
+[2025-10-14 18:42:25] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM member ORDER BY name 
+[2025-10-14 18:42:30] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 18:44:19] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:44:20] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:44:20] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:44:20] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:44:20] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:44:20] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:44:33] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:47:03 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 18:47:35] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:47:35] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:47:35] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:47:35] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:47:35] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:47:35] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:48:01] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:50:57 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 18:51:38] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:51:38] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:51:38] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:51:38] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:51:38] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:51:38] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:52:01] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 18:52:01] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 18:52:13] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM member ORDER BY name 
+[2025-10-14 18:52:22] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 18:54:03] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 18:54:04] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 18:54:07] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 18:54:07] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 18:54:07] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 18:54:07] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 18:54:07] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 18:54:07] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 18:54:16] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 18:54:16] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: librarian 
+[2025-10-14 18:54:24] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 6:58:29 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 19:00:24] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:00:24] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:00:24] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:00:24] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:00:24] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:00:24] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:00:33] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:00:33] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: librarian 
+[2025-10-14 19:00:53] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:01:06] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: librarian 
+[2025-10-14 19:01:07] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:01:09] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:01:09] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:01:09] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:01:09] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:01:09] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:01:09] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:01:16] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:01:16] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 19:01:18] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:01:22] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:01:36] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 19:01:37] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:04:47 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 19:06:26] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:06:26] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:06:26] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:06:26] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:06:26] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:06:26] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:06:34] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:06:34] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: user 
+[2025-10-14 19:07:05] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan ORDER BY loan_date DESC 
+[2025-10-14 19:07:10] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:07:23] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:07:36] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: user 
+[2025-10-14 19:07:37] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:07:43] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:07:43] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:07:43] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:07:43] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:07:43] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:07:43] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:07:54] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:07:54] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: librarian 
+[2025-10-14 19:08:11] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:08:43] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM loan 
+[2025-10-14 19:08:43] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM loan WHERE returned = FALSE 
+[2025-10-14 19:08:43] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM loan WHERE returned = FALSE AND due_date < CURDATE() 
+[2025-10-14 19:08:43] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:08:47] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book WHERE stock > 0 ORDER BY title 
+[2025-10-14 19:08:54] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: librarian 
+[2025-10-14 19:08:55] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:09:03] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:09:03] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:09:03] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:09:03] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:09:03] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:09:03] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:09:14] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:09:14] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: admin 
+[2025-10-14 19:09:40] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged out successfully: admin 
+[2025-10-14 19:09:40] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:09:42] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:09:42] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:09:42] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:09:42] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:09:43] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:09:43] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:10:06] [WARNING] com.codeup.libronova.service.impl.AuthenticationServiceImpl - Credential validation failed: Username can only contain letters, numbers, and underscores 
+[2025-10-14 19:10:34] [WARNING] com.codeup.libronova.service.impl.AuthenticationServiceImpl - Credential validation failed: Username can only contain letters, numbers, and underscores 
+[2025-10-14 19:10:41] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:13:32 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 19:14:06] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:14:06] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:14:06] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:14:06] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:14:06] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:14:06] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:14:18] [WARNING] com.codeup.libronova.service.impl.AuthenticationServiceImpl - Credential validation failed: Username can only contain letters, numbers, and underscores 
+[2025-10-14 19:14:41] [WARNING] com.codeup.libronova.service.impl.AuthenticationServiceImpl - Credential validation failed: Username can only contain letters, numbers, and underscores 
+[2025-10-14 19:15:02] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM user WHERE username = ? 
+[2025-10-14 19:15:02] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO user (username, password, role) VALUES (?, ?, ?) 
+[2025-10-14 19:15:02] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 4 
+[2025-10-14 19:15:02] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User created successfully with ID: 4 
+[2025-10-14 19:15:04] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM user WHERE username = ? AND password = ? 
+[2025-10-14 19:15:04] [INFO] com.codeup.libronova.service.impl.AuthenticationServiceImpl - User logged in successfully: lili 
+[2025-10-14 19:15:07] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:15:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM loan ORDER BY loan_date DESC 
+[2025-10-14 19:15:24] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT * FROM book ORDER BY title 
+[2025-10-14 19:15:27] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:23:42 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 19:24:20] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:24:20] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:24:20] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:24:20] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:24:20] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:24:20] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:25:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM user WHERE username = ? 
+[2025-10-14 19:25:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO member (name, email, phone, active) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:25:20] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 6 
+[2025-10-14 19:25:20] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO user (username, password, role, member_id) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:25:20] [SEVERE] com.codeup.libronova.dao.BaseDAO - Update with keys execution failed: Unknown column 'member_id' in 'field list' 
+[2025-10-14 19:25:33] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:32:58] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:32:58] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:32:58] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:32:58] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:32:58] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:32:58] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:33:28] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM user WHERE username = ? 
+[2025-10-14 19:33:28] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO member (name, email, phone, active) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:33:28] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 7 
+[2025-10-14 19:33:28] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO user (username, password, role, member_id) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:33:28] [SEVERE] com.codeup.libronova.dao.BaseDAO - Update with keys execution failed: Unknown column 'member_id' in 'field list' 
+[2025-10-14 19:35:46] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+oct 14, 2025 7:38:17 P. M. com.codeup.libronova.config.DatabaseConnection getConnection
+INFORMACIÓN: Database connection established successfully
+[2025-10-14 19:38:18] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:38:18] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:38:18] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:38:18] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:38:18] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:38:18] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:39:34] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM user WHERE username = ? 
+[2025-10-14 19:39:34] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO member (name, email, phone, active) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:39:34] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 8 
+[2025-10-14 19:39:34] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO user (username, password, role, member_id) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:39:34] [SEVERE] com.codeup.libronova.dao.BaseDAO - Update with keys execution failed: Unknown column 'member_id' in 'field list' 
+[2025-10-14 19:39:43] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
+[2025-10-14 19:42:07] [INFO] com.codeup.libronova.config.LoggerConfig - Logging system configured successfully. Logs will be written to app.log 
+[2025-10-14 19:42:07] [INFO] com.codeup.libronova.LibroNova - Starting LibroNova Library Management System 
+[2025-10-14 19:42:07] [SEVERE] com.codeup.libronova.config.DatabaseConnection - Configuration file not found: config.properties 
+[2025-10-14 19:42:07] [INFO] com.codeup.libronova.config.DatabaseConnection - Using default database configuration 
+[2025-10-14 19:42:07] [INFO] com.codeup.libronova.LibroNova - Database connection successful 
+[2025-10-14 19:42:07] [INFO] com.codeup.libronova.ui.LibraryUI - LibraryUI initialized 
+[2025-10-14 19:42:29] [INFO] com.codeup.libronova.dao.BaseDAO - Executing query: SELECT COUNT(*) FROM user WHERE username = ? 
+[2025-10-14 19:42:29] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO member (name, email, phone, active) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:42:29] [INFO] com.codeup.libronova.dao.BaseDAO - Generated ID: 9 
+[2025-10-14 19:42:29] [INFO] com.codeup.libronova.dao.BaseDAO - Executing update with keys: INSERT INTO user (username, password, role, member_id) VALUES (?, ?, ?, ?) 
+[2025-10-14 19:42:29] [SEVERE] com.codeup.libronova.dao.BaseDAO - Update with keys execution failed: Unknown column 'member_id' in 'field list' 
+[2025-10-14 19:42:35] [INFO] com.codeup.libronova.LibroNova - Application closed normally 
